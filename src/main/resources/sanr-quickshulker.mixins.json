@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "com.ansanr.quickshulker.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "AbstractContainerScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "mixins": [
+    "QuickShulkerHandGuardMixin"
+  ]
+}
