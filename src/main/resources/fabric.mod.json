@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "sanr_quickshulker",
+  "version": "1.0.0",
+  "name": "Sanr Quick Shulker",
+  "description": "蹲下右键空气打开潜影盒；背包内右键潜影盒直接打开。支持任意大小的潜影盒容器。",
+  "authors": ["Ansanr"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.ansanr.quickshulker.SanrQuickShulker"]
+  },
+  "mixins": [
+    { "config": "sanr-quickshulker.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": ">=26.2 <26.3",
+    "fabric-api": "*",
+    "java": ">=21"
+  }
+}
